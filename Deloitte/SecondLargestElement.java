@@ -21,3 +21,13 @@ public class SecondLargestElement {
   System.out.println("Second Largest Element: "+ second_Largest);
 }
 }
+
+/**
+ * 
+ * I track the largest and second-largest values in a single pass. 
+ * When a new value is bigger than the current max, the old max becomes the second. 
+ * When it's smaller but bigger than the current second, it replaces the second. 
+ * Equal values are ignored, so duplicates don't break the result. 
+ * This runs in O(n) time and O(1) space, without sorting."
+ * 
+ */
