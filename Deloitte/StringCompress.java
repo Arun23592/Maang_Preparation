@@ -8,6 +8,12 @@ public class StringCompress {
     StringBuilder result = new StringBuilder();
 
     char currentChar = input.charAt(0);
+
+    for(int i=0; i<input.length(); i++){
+      if(input.charAt(i) == currentChar){
+        count++;
+      }
+    }
   }
   
 
