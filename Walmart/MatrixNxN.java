@@ -1,4 +1,4 @@
-package Maang_Preparation.Walmart;
+package Walmart;
 
 import java.util.ArrayList;
 import java.util.List;
