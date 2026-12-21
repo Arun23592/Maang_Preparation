@@ -14,6 +14,7 @@ public class StringCompress {
     for(int i=0; i<input.length(); i++){
       if(input.charAt(i) == currentChar){
         count++;
+
       }
     }
   }
@@ -21,5 +22,6 @@ public class StringCompress {
 
   public static void main(String[] args){
     String input = "aaabbcc";
+    String result = countIdenticalString(input);
   }
 }
