@@ -23,9 +23,13 @@ public class StringCompress {
     return result.toString();
   }
 
-  public void appendRun(StringBuilder result, char currentChar, int count){
+  public void appendRun(StringBuilder result, char ch, int count){
     if(count > 2){
-      result.append(currentChar).append(count)
+      result.append(ch).append(count);
+    }else{
+      for(int i=0; i<count; i++){
+        result.append(ch);
+      }
     }
   }
   
