@@ -15,10 +15,18 @@ public class StringCompress {
       if(input.charAt(i) == currentChar){
         count++;
 
+      }else {
+
       }
     }
 
     return result.toString();
+  }
+
+  public void appendRun(StringBuilder result, char currentChar, int count){
+    if(count > 2){
+      result.append(currentChar).append(count)
+    }
   }
   
 
