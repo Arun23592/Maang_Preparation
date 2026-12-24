@@ -17,13 +17,19 @@ public class StringCompress {
 
       }else {
 
+        appendRun(result, currentChar, count);
+        currentChar = input.charAt(i);
+        count = 1;
+
       }
     }
+
+    appendRun(result, currentChar, count);
 
     return result.toString();
   }
 
-  public void appendRun(StringBuilder result, char ch, int count){
+  public static void appendRun(StringBuilder result, char ch, int count){
     if(count > 2){
       result.append(ch).append(count);
     }else{
