@@ -29,3 +29,18 @@ public class FirstNonRepeatingIndex {
   }
   
 }
+
+
+/**
+ * 
+ * Problem: First non-repeating character in a stream of orders
+Given a string s of lowercase letters, return the index of the first character that appears exactly once. If none, return -1.
+Examples:
+- s = "leetcode" → 0 (l)
+- s = "loveleetcode" → 2 (v)
+- s = "aabb" → -1
+Constraints: length up to 100,000. Aim for O(n) time.
+Bonus if you finish early: explain how you’d handle a stream where characters arrive one by one and you must answer after each arrival.
+ * 
+ * 
+ */
