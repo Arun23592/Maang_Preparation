@@ -1,0 +1,43 @@
+package Walmart;
+
+public class TargetSum {
+
+
+  public static int[] twoSum(int[] nums, int target){
+    int left = 0;
+    int right = nums.length - 1;
+
+    
+    while(left < right){
+      int sum = nums[left] + nums[right];   //// recompute each iteration
+      if(sum == target) return new int[]{left, right};
+
+      if(sum < target) {
+        left++;
+      }
+
+      if(sum > target){
+        right--;
+      }
+    }
+
+    return new int[]{-1, -1};
+  }
+
+  public static void main(String[] args){
+    int[] nums = {2, 7, 11, 15};
+    int target = 9;
+
+    
+
+    int[] twoSums = twoSum(nums, target);
+    if(twoSums.length == 0){
+      System.out.println("No solution found");
+    }else{
+      System.out.println("Indexes: "+ twoSums[0]+ ", "+ twoSums[1]);
+    }
+  }
+  
+}
+
+
