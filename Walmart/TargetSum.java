@@ -41,3 +41,16 @@ public class TargetSum {
 }
 
 
+
+/**
+ * 
+ * Problem: Given a sorted array nums and target, return the indices of the two numbers adding to target.
+- [2,7,11,15], 9 → [0,1]
+- [2,3,4], 6 → [0,2]
+- [-1,0], -1 → [0,1]
+- [1,2,3], 100 → [-1,-1]
+- [3,3], 6 → [0,1]
+Aim O(n) time, O(1) extra space. Paste your Java solution when done.
+ * 
+ * 
+ */
