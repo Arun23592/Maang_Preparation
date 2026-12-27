@@ -24,8 +24,8 @@ public class TwoSum {
   
 
   public static void main(String[] args) {
-    int[] nums = {6, 8, 11, 6, 7, 18, 2};
-    int target = 17;
+    int[] nums = {2,7,11,15};
+    int target = 9;
     TwoSum sum = new TwoSum();
     int[] twoSum = sum.findTwoSum(nums, target);
     if (twoSum.length == 0) {
