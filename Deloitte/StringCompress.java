@@ -11,7 +11,7 @@ public class StringCompress {
 
     int count = 1;
 
-    for(int i=0; i<input.length(); i++){
+    for(int i=1; i<input.length(); i++){
       if(input.charAt(i) == currentChar){
         count++;
 
