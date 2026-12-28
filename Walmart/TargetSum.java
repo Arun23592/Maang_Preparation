@@ -51,6 +51,9 @@ public class TargetSum {
 - [1,2,3], 100 → [-1,-1]
 - [3,3], 6 → [0,1]
 Aim O(n) time, O(1) extra space. Paste your Java solution when done.
+
+That passes all five examples, O(n) time, O(1) space. 
+Lesson for tomorrow: any variable derived from loop pointers must be recomputed inside the loop.
  * 
  * 
  */
