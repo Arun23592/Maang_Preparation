@@ -41,6 +41,7 @@ Examples:
 - s = "aabb" → -1
 Constraints: length up to 100,000. Aim for O(n) time.
 Bonus if you finish early: explain how you’d handle a stream where characters arrive one by one and you must answer after each arrival.
+
  * 
  * 
  */
